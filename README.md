@@ -2179,10 +2179,37 @@ We hebben dark patterns onderzocht op een website die we vaak bezoeken (in ons g
 
 <img src="" alt="wireflows dark patterns youtube">
 
-### Spiekbriefje shortcuts:
+### Spiekbriefje (Mac) shortcuts:
 
 - Tab: Volgende element op een website
 - Control + Option + (< of >): Door alle elementen van de website navigeren
+- Control + Option + U:
+- Home: Naar begin van de pagina
+- End: Naar eind van de pagina
+- Enter: Selecteren / Confirm
+- CMD + W: Tabblad afsluiten
+- CMD + Tab: Switch tabblad
+- CMD + R: Pagina verversen
+- CMD + F: Zoeken op een webpagina
+- CMD + M: Mute / Unmute
+- CMD + T: Nieuw tabblad
+- f5: Pagina verversen
+- f11: Full screen
+- f12: Developer tools openen
+- Control + Option + Command + Shift + Pijltje rechts / links (daarna pijltje omhoog en omlaag om selectie te maken): Stem / instellingen veranderen
+
+### Spiekbriefje (Windows) shortcuts
+
+- [Windows key]+[control]+[enter]: Zet Narrator aan
+- [caps lock]+[control]+[I]: start met lezen vanaf het begin van de pagina
+- [caps lock]+[↓]: verder met lezen vanaf waar je gebleven was
+- [control]: shut up!!!
+- [caps lock]+[spatie]: scan-mode aan/uitzetten
+- [H] / [shift]+[H]: Naar de volgende heading / vorige heading
+- [2] / [shift]+[2]: naar de volgde <h2> / vorige <h2>
+- [caps lock]+[F6]: open lijst met headings
+- [K] / [shift]+[K]: Naar de volgende link / vorige link
+- [caps lock]+[F7]: open lijst met links
 - Home: Naar begin van de pagina
 - End: Naar eind van de pagina
 - Enter: Selecteren / Confirm
