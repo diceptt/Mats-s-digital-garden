@@ -2170,6 +2170,18 @@ Vandaag zijn we begonnen met de kickoff van de tweede sprint. Deze sprint gaat o
 
 </details>
 
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+<!--2 dec sprint 2 lesdag 2-->
+
 <details open>
 <summary>2 dec Sprint 2 Lesdag 2</summary>
 

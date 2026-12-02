@@ -514,6 +514,10 @@ main > img:nth-of-type(2) {
 form {
   width: 40vw;
   margin: 0 auto;
+  padding: 1rem;
+  border-radius: 2em;
+  background-color: var(--lichtkleur);
+  color: white;
 }
 
 label {
@@ -536,22 +540,19 @@ textarea {
 
 input,
 textarea {
-  border: 1px solid var(--highlight-invalid);
   font: inherit;
 }
 
 fieldset {
-  border: 1px solid var(--highlight-invalid);
+  border: none;
   padding: 1em;
-  background: var(--bg-invalid);
   margin-block-end: 1em;
 }
 
 legend {
   background: inherit;
   width: 100%;
-  margin: 0 -1em;
-  padding: 0.5em 1em 0;
+  margin: 0 -0.5em;
   font-weight: bold;
 }
 
