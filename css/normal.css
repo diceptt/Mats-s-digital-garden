@@ -26,6 +26,10 @@ html {
   --lichtkleur: light-dark(#f7dec6, #e67f20);
   --wandkleur: light-dark(#faf0e6, #f0c9a3);
   --accentkleur: light-dark(#5e9e56, #545e4d);
+  --bg-invalid: lightpink;
+  --bg-valid: yellow;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
 }
 
 /* a11yproject, van sanne geleerd */
@@ -483,6 +487,10 @@ main > section:nth-of-type(3) {
 - MARK: Kastpoten
 **************************/
 
+footer {
+  margin: 0 auto;
+}
+
 main > img:nth-of-type(1) {
   margin-top: -1.6rem;
   max-height: 4rem;
@@ -497,4 +505,84 @@ main > img:nth-of-type(2) {
   grid-column: 1 / -1;
   grid-row: 5;
   justify-self: end;
+}
+
+/**************************
+- MARK: Form
+**************************/
+
+form {
+  width: 40vw;
+  margin: 0 auto;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+
+input,
+textarea {
+  border: 1px solid var(--highlight-invalid);
+  font: inherit;
+}
+
+fieldset {
+  border: 1px solid var(--highlight-invalid);
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid red;
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+form:valid {
+  background-color: green;
+}
+
+button:nth-last-of-type {
+  border: 1px solid red;
 }

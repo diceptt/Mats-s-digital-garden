@@ -1575,3 +1575,639 @@ Verdergewerkt aan CSS.
 ### Thuis
 
 Heb gewerkt aan illustraties en deze als vervanging van de placeholders geplaatst.
+
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+<!--27 nov sprint 1 lesdag 6-->
+
+<details open>
+<summary>27 nov Sprint 1 Lesdag 5</summary>
+
+### Wat heb ik vandaag gedaan:
+
+In de les zijn we bezig geweest met een retrospect, waarbij we eerst wat hebben opgewarmd met schetsen, en vervolgens een grafiek hebben gemaakt over hoe de eerste sprint ging. Vervolgens moesten we op basis hiervan een metafoor schetsen. Zie hieronder het resultaat daarvan:
+
+<img src="" alt="retrospect metafoor tekening en oefeningen"/>
+
+### Feedback
+
+Verder hebben we persoonlijke feedback gekregen bij een 1 op 1 gesprek. Ik heb hier nuttige inzichten en trucjes uit opgedaan. Zo was bij mij de grootste valkuil van mijn werk tot nu toe de responsiveness van de pagina. De feedback was dan ook dat ik met de basisblokken van mijn pagina langzaam opnieuw op moest bouwen, nu wel op een responsive manier.
+
+### Checkout vragen:
+
+#### _Vervolgstappen voor de volgende sprint_
+
+> Pagina opnieuw responsive opbouwen en verdergaan met tekeningen voor platenhoezen / lamp
+
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+<!--Weekend 28-29 nov sprint 1 afsluiting-->
+
+<details open>
+<summary>27 nov Sprint 1 Lesdag 5</summary>
+
+### Wat heb ik gedaan:
+
+Ik ben begonnen met het maken van schetsen van de verschillende breakpoints die ik wilde gebruiken. Vervolgens heb ik, gebruikmakend van de globale onderdelen van mijn pagina (zoals de sections, lists en andere elementen), mijn pagina opnieuw opgebouwd in codepen, om te kunnen schalen en testen.
+
+### Code update
+
+Allereerst de schetsen van de verschillende breakpoints:
+
+<img src="" alt="schetsen breakpoints hoofdpagina">
+
+En de nieuwe code, opgebouwd in codepen vanuit de basisonderdelen.
+
+```css
+/**************************
+- MARK: Fonts
+**************************/
+
+@font-face {
+  font-family: "Fraunces";
+  src: url(../fonts/fraunces-latin-700-normal.ttf);
+  font-weight: 700;
+  font-style: bold;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url(../fonts/outfit-latin-400-normal.ttf);
+  font-weight: 400;
+  font-style: normal;
+}
+
+/**************************
+- MARK: Custom properties
+**************************/
+
+html {
+  color-scheme: light dark;
+  --kastkleur: light-dark(#704830, #4f3323);
+  --lichtkleur: light-dark(#f7dec6, #e67f20);
+  --wandkleur: light-dark(#faf0e6, #f0c9a3);
+  --accentkleur: light-dark(#5e9e56, #545e4d);
+}
+
+/* a11yproject, van sanne geleerd */
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/**************************
+- MARK: Algemene Styling
+**************************/
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  background-color: var(--wandkleur);
+  color: black;
+  font-family:
+    Outfit,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  min-height: 100dvh;
+}
+
+ul {
+  list-style: none;
+}
+
+/**************************
+- MARK: Header
+**************************/
+
+header > h1 {
+  font-family:
+    Fraunces,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/**************************
+- MARK: Footer
+**************************/
+
+footer {
+}
+
+/**************************
+- MARK: Main
+**************************/
+
+main {
+  width: 92vw;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 1.5rem;
+
+  @media (min-width: 40rem) {
+    width: 85vw;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+  }
+
+  @media (min-width: 65rem) {
+    width: 60vw;
+    max-width: 70rem;
+  }
+}
+
+/**************************
+- MARK: Section plankjes met platen
+**************************/
+
+main > section:nth-of-type(1),
+main > section:nth-of-type(2) {
+  grid-column: 1 / -1;
+  border-bottom: 20px solid var(--kastkleur);
+  padding: 1rem;
+
+  & > ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: -1rem;
+  }
+
+  & li {
+    aspect-ratio: 1 / 1;
+    max-width: 14rem;
+    width: 100%;
+    justify-self: center;
+  }
+
+  @media (min-width: 40rem) {
+    padding: 1rem 2rem;
+
+    & > ul {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    & li {
+      max-width: 13rem;
+    }
+
+    & li:nth-child(1) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (min-width: 65rem) {
+    padding: 1rem 3rem;
+
+    & > ul {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    & li {
+      max-width: none;
+    }
+
+    & li:nth-child(1) {
+      grid-column: auto;
+    }
+  }
+
+  & a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 0.5rem;
+    text-decoration: none;
+    padding: 1rem 0;
+    transition: transform 0.4s ease-in;
+
+    &:hover {
+      transform: translateY(-10px) rotate(2deg);
+      cursor: grab;
+    }
+  }
+
+  /* ! PLACEHOLDER SVG HIER KOMEN EIGEN SVGS! */
+  & svg {
+    width: 100%;
+    max-width: 8rem;
+    overflow: visible;
+
+    & .disc {
+      fill: #1e1e1e;
+    }
+
+    & .grooves {
+      fill: none;
+      stroke: rgb(255 255 255 / 0.2);
+      stroke-width: 1;
+    }
+
+    & .label {
+      fill: var(--accentkleur);
+    }
+
+    & .hole {
+      fill: var(--wandkleur);
+    }
+  }
+}
+
+main > section:nth-of-type(1) {
+  @media (min-width: 65rem) {
+    margin-left: 5rem;
+  }
+
+  & span {
+    color: black;
+  }
+
+  /* Plaat 1 */
+  & li:nth-child(1) {
+  }
+
+  /* Plaat 2 */
+  & li:nth-child(2) {
+    background-color: white;
+    & .label {
+      fill: dodgerblue;
+    }
+  }
+
+  /* Plaat 3 */
+  & li:nth-child(3) {
+    background-color: white;
+    & .label {
+      fill: purple;
+    }
+  }
+}
+
+main > section:nth-of-type(2) {
+  margin-bottom: 3rem;
+
+  @media (min-width: 65rem) {
+    margin-right: 5rem;
+  }
+
+  & span {
+    color: black;
+  }
+
+  /* Plaat 4 */
+  & li:nth-child(1) {
+    background-color: white;
+    & .label {
+      fill: teal;
+    }
+  }
+
+  /* Plaat 5 */
+  & li:nth-child(2) {
+    background-color: white;
+    & .label {
+      fill: gold;
+    }
+  }
+
+  /* Plaat 6 */
+  & li:nth-child(3) {
+    background-color: white;
+    & .label {
+      fill: pink;
+    }
+  }
+}
+
+/**************************
+- MARK: Light / dark mode lamp
+**************************/
+
+main > button:nth-of-type(1) {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  justify-self: start;
+  align-self: end;
+  margin-inline-start: 5%;
+  background-color: transparent;
+  border: none;
+  margin-bottom: -1rem;
+
+  & svg {
+    width: 100%;
+    max-width: 6.5rem;
+    height: auto;
+    overflow: visible;
+  }
+
+  @media (min-width: 40rem) {
+    grid-column: 1 / 2;
+    margin-inline-start: 10%;
+
+    & svg {
+      max-width: 9rem;
+    }
+  }
+
+  @media (min-width: 65rem) {
+    & svg {
+      max-width: 11rem;
+    }
+  }
+}
+
+/**************************
+- MARK: Platenspeler
+**************************/
+
+main > a:nth-of-type(1) {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  justify-self: end;
+  align-self: end;
+  margin-inline-end: 5%;
+  margin-bottom: -1rem;
+
+  & img,
+  & svg {
+    width: 100%;
+    max-width: 9rem;
+    height: auto;
+    overflow: visible;
+  }
+
+  @media (min-width: 40rem) {
+    grid-column: 2 / 3;
+    margin-inline-end: 10%;
+
+    & img,
+    & svg {
+      max-width: 12rem;
+    }
+  }
+
+  @media (min-width: 65rem) {
+    margin-inline-end: 15%;
+
+    & img,
+    & svg {
+      max-width: 14rem;
+    }
+  }
+
+  &:hover {
+    filter: drop-shadow(1px 1px yellow) drop-shadow(-1px -1px yellow)
+      drop-shadow(0px 1px yellow) drop-shadow(1px 0px yellow);
+  }
+}
+
+/**************************
+- MARK: Boekenkast
+**************************/
+
+main > section:nth-of-type(3) {
+  margin-top: -1.1rem;
+  padding: 2rem 1rem 0 1rem;
+  grid-column: 1 / -1;
+  grid-row: 4;
+  background-color: var(--kastkleur);
+  border: 10px solid var(--kastkleur);
+
+  & nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    padding-bottom: 1rem;
+  }
+
+  & nav a {
+    display: block;
+    writing-mode: horizontal-tb;
+    height: auto;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 3px;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+      transform: translateX(8px);
+    }
+  }
+
+  & nav li:nth-of-type(1) a {
+    background-color: aquamarine;
+    transform: none;
+    margin: 0;
+  }
+
+  & nav li:nth-of-type(2) a {
+    background-color: var(--accentkleur);
+  }
+
+  & nav li:nth-of-type(3) a {
+    background-color: olive;
+  }
+
+  & nav li:nth-of-type(4) a {
+    background-color: green;
+  }
+
+  & nav li:nth-of-type(5) a {
+    background-color: orange;
+  }
+
+  @media (min-width: 40rem) {
+    padding: 3rem 1rem 0 1rem;
+
+    & nav ul {
+      flex-direction: row;
+      align-items: flex-end;
+      gap: 0.35rem;
+      padding-bottom: 0;
+    }
+
+    & nav a {
+      writing-mode: vertical-rl;
+      width: auto;
+      height: 10rem;
+      padding: 0.8rem 0.5rem;
+
+      &:hover {
+        transform: translateY(-12px);
+      }
+    }
+
+    & nav li:nth-of-type(1) a {
+      transform: rotate(15deg);
+      margin-left: 0.5rem;
+      margin-right: 1rem;
+
+      &:hover {
+        transform: rotate(15deg) translateY(-12px);
+      }
+    }
+
+    & nav li:nth-of-type(2) a {
+      height: 11.5rem;
+    }
+
+    & nav li:nth-of-type(3) a {
+      height: 9rem;
+    }
+
+    & nav li:nth-of-type(4) a {
+      height: 8.5rem;
+      padding-inline: 1.5rem;
+    }
+  }
+}
+
+/**************************
+- MARK: Kastpoten
+**************************/
+
+main > img:nth-of-type(1) {
+  margin-top: -1.6rem;
+  max-height: 4rem;
+  grid-column: 1 / -1;
+  grid-row: 5;
+  justify-self: start;
+}
+
+main > img:nth-of-type(2) {
+  margin-top: -1.6rem;
+  max-height: 4rem;
+  grid-column: 1 / -1;
+  grid-row: 5;
+  justify-self: end;
+}
+```
+
+### Checkout vragen:
+
+#### _Vervolgstappen voor de volgende sprint_
+
+> Pagina opnieuw responsive opbouwen en verdergaan met tekeningen voor platenhoezen / lamp
+
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+<!--30 nov sprint 2 lesdag 1-->
+
+<details open>
+<summary>30 nov Sprint 2 Lesdag 1</summary>
+
+### Wat heb ik vandaag gedaan:
+
+Vandaag zijn we begonnen met de kickoff van de tweede sprint. Deze sprint gaat over, onder andere, wetgeving. We hebben een simpele form op onze pagina toegevoegd (die we de komende tijd mooier gaan maken) met behulp van Web3Forms.
+
+### Checkout vragen:
+
+#### _Wat zijn HTML landmark role elements?_
+
+> Elementen om een bepaalde groep / functie te geven aan de onderdelen erbinnen. Dit zijn bijvoorbeeld <nav> en <section>.
+
+#### _Wat zijn heading elementen en hoe horen deze 'genest' te worden?_
+
+> Heading elementen zijn titels, die in verschillende niveaus bestaan. Gebruikelijk H1 ("De reden waarom je op de pagina bent"). H2 (Kopjes bijvoorbeeld), H3, H4, H5, en eventueel H6. Je mag alleen een H5 gebruiken als er al een H4 is, enzovoorts. Een H1 staat bijvoorbeeld gebruikelijk in de <header> tag.
+
+#### _Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop._
+
+> Ik klikte al altijd op "niet accepteren" of "afwijzen", maar eigenlijk niet echt met een idee waarom. Vooral dat ik wist dat data werd verzameld. Na het uitgebreid lezen van de cookiebanners en hier wat meer naar te kijken zal ik dit zeker blijven voortzetten. Ik wist bijvoorbeeld niet dat er zo veel verschillende partijen toegang zouden krijgen tot mijn data, als je hier op 1 pagina toestemming voor gaf.
+
+</details>
+
+<details open>
+<summary>2 dec Sprint 2 Lesdag 2</summary>
+
+### Wat heb ik vandaag gedaan:
+
+We hebben dark patterns onderzocht op een website die we vaak bezoeken (in ons geval youtube), en deze vervolgens aan de hand van een wireflow verbeterd / opgelost. (zie hieronder de schetsen van onze wireflows en oplossing.) Ik heb dit samen met Sam en Wen Wen gedaan
+
+<img src="" alt="wireflows dark patterns youtube">
+
+### Spiekbriefje shortcuts:
+
+- Tab: Volgende element op een website
+- Control + Option + (< of >): Door alle elementen van de website navigeren
+- Home: Naar begin van de pagina
+- End: Naar eind van de pagina
+- Enter: Selecteren / Confirm
+- Ctrl + W: Tabblad afsluiten
+- Ctrl + Tab: Switch tabblad
+- Ctrl + R: Pagina verversen
+- Ctrl + F: Zoeken op een webpagina
+- Ctrl + M: Mute / Unmute
+- Ctrl + T: Nieuw tabblad
+- f5: Pagina verversen
+- f11: Full screen
+- f12: Developer tools openen
+
+### Checkout vragen:
+
+#### _Wat is een wireflow en wat heb je er aan?_
+
+> Een flowchart die in plaats van flowchart elementen wireframes gebruikt, om een bepaalde actie te laten zien. Hiermee kun je duidelijk zien wat de interactie is en per interactie visueel bekijken wat de gebruiker dan ziet.
+
+#### _Wat zijn dark UX patterns? Geef drie voorbeelden..._
+
+> Hidden costs, fake urgency, fake scarcity.
+
+#### _Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component?_
+
+> Dat het voor de gebruiker duidelijk is wat er van hem/haar gevraagd word en hun de verschillende opties die ze hebben duidelijk voorleggen.
+
+</details>
