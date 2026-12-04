@@ -2289,4 +2289,8 @@ Html validatie met behulp van de w3 validator. Door de aanpassingen die ik giste
 
 > TIjdens het gesprek met mijn docenten heb ik verschillende inzichten verkregen: het ontwerp van de platen plankjes moet opnieuw. Dit gevoel had ik al een beetje, maar het past gewoon niet binnen het mobiele scherm (in welke vorm dan ook). Een idee is hiervoor bijvoorbeeld een platenbak / ze achter elkaar zetten. Voor het contactformulier ook wat aanpassingen (dit past totaal niet bij de pagina zoals hij nu is, hij is lelijk), dit kan in de vorm van een knop rechtsonder in het scherm bijvoorbeeld, die meescrolled met de pagina en een popup opent met de form. Ook moet het stukje van de "webring" van de standaard code gestyled worden. Dit kan door de class webring aan te roepen, ook al staat de aanmaak hiervan in de aangeleverde javascript. Als tip heb ik ook Emmet (emmet cheatsheet) gekregen, dit bespaart een hoop schrijven. Verder heeft Sanne me laten zien hoe ik bijvoorbeeld dingen in 3d plaats en achter elkaar zit (perspectief etc.). Een paar regels die ik hiervoor heb opgeschreven: transform-style: preserve-3d (tegen alle parents zeggen). perspective. translate: 3 waardes (x y z). calc functie in translate (sibling-index() - 1) - om begin. pointer-events (none / all) gebruiken om objecten door de body heen te gaan.
 
+### Zelf gedaan:
+
+webring gestyled
+
 </details>
