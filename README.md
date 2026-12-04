@@ -1607,6 +1607,8 @@ Verder hebben we persoonlijke feedback gekregen bij een 1 op 1 gesprek. Ik heb h
 
 > Pagina opnieuw responsive opbouwen en verdergaan met tekeningen voor platenhoezen / lamp
 
+</details>
+
 <!--Weekend 28-29 nov sprint 1 afsluiting-->
 <!--Weekend 28-29 nov sprint 1 afsluiting-->
 <!--Weekend 28-29 nov sprint 1 afsluiting-->
@@ -1615,8 +1617,8 @@ Verder hebben we persoonlijke feedback gekregen bij een 1 op 1 gesprek. Ik heb h
 <!--Weekend 28-29 nov sprint 1 afsluiting-->
 <!--Weekend 28-29 nov sprint 1 afsluiting-->
 
-<details open>
-<summary>27 nov Sprint 1 Lesdag 5</summary>
+<details>
+<summary>28-29 nov Sprint afsluiting</summary>
 
 ### Wat heb ik gedaan:
 
@@ -2138,6 +2140,8 @@ main > img:nth-of-type(2) {
 #### _Vervolgstappen voor de volgende sprint_
 
 > Pagina opnieuw responsive opbouwen en verdergaan met tekeningen voor platenhoezen / lamp
+
+</details>
 
 <!--30 nov sprint 2 lesdag 1-->
 <!--30 nov sprint 2 lesdag 1-->
