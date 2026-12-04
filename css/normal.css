@@ -538,7 +538,7 @@ label:has(input[type="checkbox"]) {
 
 textarea {
   field-sizing: content;
-  min-height: 10lh;
+  min-height: 5lh;
   padding: 1em;
   caret-color: var(--kastkleur);
 }
@@ -599,7 +599,7 @@ form:valid {
   background-color: green;
 }
 
-button:nth-last-of-type(1) {
+form button[type="submit"] {
   font: inherit;
   padding: 0.5em 1em;
   margin: 1em 0 1em 0;
@@ -615,6 +615,61 @@ form p {
   padding: 0.75rem 1rem;
   border-radius: 0.5em;
   font-size: 0.8rem;
+}
+
+.contact-knop {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 1;
+  padding: 1rem 1rem;
+  border-radius: 1rem;
+  border: 3px solid var(--lichtkleur);
+  background-color: var(--kastkleur);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.5s;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+#contact-dialog {
+  position: fixed;
+  inset: auto;
+  bottom: 5.5rem;
+  right: 1.5rem;
+  left: auto;
+  margin: 0;
+  z-index: 2;
+  width: clamp(18rem, 90vw, 34rem);
+  max-height: 80dvh;
+  border: none;
+  border-radius: 1em;
+  background: transparent;
+}
+
+#contact-dialog::backdrop {
+  background-color: rgb(0 0 0 / 0.45);
+  backdrop-filter: blur(2px);
+}
+
+#contact-dialog form {
+  width: 100%;
+}
+
+#contact-dialog .close {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  width: 2.5em;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 0.6em;
+  background-color: var(--kastkleur);
+  color: white;
+  cursor: pointer;
 }
 
 /**************************
