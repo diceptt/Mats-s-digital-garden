@@ -1037,7 +1037,7 @@ Belangrijkste punten: Als bestandsformaat voor iconen / tekeningen is svg handig
 <!--25 nov sprint 1 lesdag 5-->
 <!--25 nov sprint 1 lesdag 5-->
 
-<details open>
+<details>
 <summary>25 nov Sprint 1 Lesdag 5</summary>
 
 ### Wat heb ik vandaag gedaan:
@@ -1576,6 +1576,8 @@ Verdergewerkt aan CSS.
 
 Heb gewerkt aan illustraties en deze als vervanging van de placeholders geplaatst.
 
+</details>
+
 <!--27 nov sprint 1 lesdag 6-->
 <!--27 nov sprint 1 lesdag 6-->
 <!--27 nov sprint 1 lesdag 6-->
@@ -1586,8 +1588,8 @@ Heb gewerkt aan illustraties en deze als vervanging van de placeholders geplaats
 <!--27 nov sprint 1 lesdag 6-->
 <!--27 nov sprint 1 lesdag 6-->
 
-<details open>
-<summary>27 nov Sprint 1 Lesdag 5</summary>
+<details>
+<summary>27 nov Sprint 1 Lesdag 6</summary>
 
 ### Wat heb ik vandaag gedaan:
 
@@ -2147,7 +2149,7 @@ main > img:nth-of-type(2) {
 <!--30 nov sprint 2 lesdag 1-->
 <!--30 nov sprint 2 lesdag 1-->
 
-<details open>
+<details>
 <summary>30 nov Sprint 2 Lesdag 1</summary>
 
 ### Wat heb ik vandaag gedaan:
@@ -2182,7 +2184,7 @@ Vandaag zijn we begonnen met de kickoff van de tweede sprint. Deze sprint gaat o
 <!--2 dec sprint 2 lesdag 2-->
 <!--2 dec sprint 2 lesdag 2-->
 
-<details open>
+<details>
 <summary>2 dec Sprint 2 Lesdag 2</summary>
 
 ### Wat heb ik vandaag gedaan:
