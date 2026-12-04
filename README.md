@@ -2166,11 +2166,11 @@ Vandaag zijn we begonnen met de kickoff van de tweede sprint. Deze sprint gaat o
 
 #### _Wat zijn HTML landmark role elements?_
 
-> Elementen om een bepaalde groep / functie te geven aan de onderdelen erbinnen. Dit zijn bijvoorbeeld <nav> en <section>.
+> Elementen om een bepaalde groep / functie te geven aan de onderdelen erbinnen. Dit zijn bijvoorbeeld nav en section.
 
 #### _Wat zijn heading elementen en hoe horen deze 'genest' te worden?_
 
-> Heading elementen zijn titels, die in verschillende niveaus bestaan. Gebruikelijk H1 ("De reden waarom je op de pagina bent"). H2 (Kopjes bijvoorbeeld), H3, H4, H5, en eventueel H6. Je mag alleen een H5 gebruiken als er al een H4 is, enzovoorts. Een H1 staat bijvoorbeeld gebruikelijk in de <header> tag.
+> Heading elementen zijn titels, die in verschillende niveaus bestaan. Gebruikelijk H1 ("De reden waarom je op de pagina bent"). H2 (Kopjes bijvoorbeeld), H3, H4, H5, en eventueel H6. Je mag alleen een H5 gebruiken als er al een H4 is, enzovoorts. Een H1 staat bijvoorbeeld gebruikelijk in de header tag.
 
 #### _Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop._
 
