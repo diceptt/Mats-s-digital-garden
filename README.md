@@ -2250,3 +2250,35 @@ We hebben dark patterns onderzocht op een website die we vaak bezoeken (in ons g
 > Dat het voor de gebruiker duidelijk is wat er van hem/haar gevraagd word en hun de verschillende opties die ze hebben duidelijk voorleggen.
 
 </details>
+
+<!--4 dec sprint 2 lesdag 3-->
+<!--4 dec sprint 2 lesdag 3-->
+<!--4 dec sprint 2 lesdag 3-->
+<!--4 dec sprint 2 lesdag 3-->
+<!--4 dec sprint 2 lesdag 3-->
+<!--4 dec sprint 2 lesdag 3-->
+
+<details open>
+<summary>4 dec Sprint 2 Lesdag 3</summary>
+
+### Wat heb ik vandaag gedaan:
+
+Html validatie met behulp van de w3 validator. Door de aanpassingen die ik gister heb gemaakt waren er gelukkig geen grote errors / warnings.
+
+<img src="./readme-images/validator-resultaten.png" alt="w3 validator resultaten" width="300">
+
+### Checkout vragen:
+
+#### _Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?_
+
+> HTML validatie is eigenlijk het controleren van de juistheid van de markup code (wat anders lastig is om te zien omdat de browser automatisch fouten verbeterd en de code omzet in een DOM). HTML validatie is belangrijk voor voorspelbaarheid (dat de code door elke browser hetzelfde wordt "geparsed"), toegankelijkheid (vaak zijn validatiefouten ook meteen toegankelijkheidsfouten) en onderhoudbaarheid (als de html gevalideerd is kun je bij een eventuele bug de html uitsluiten en al direct in de css zoeken).
+
+#### _Welke dingen vielen je op?_
+
+> Ik had vooral info meldingen, die veroorzaakt werden door de linter (prettier) die sluit bijvoorbeeld <img /> zo af, terwijl de validator wilde dat het zo <img> gedaan werd.
+
+#### _Welke feedback heb je ontvangen tijdens het gesprek met je docenten?_
+
+>
+
+</details>
