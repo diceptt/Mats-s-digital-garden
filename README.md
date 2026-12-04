@@ -2226,7 +2226,7 @@ We hebben dark patterns onderzocht op een website die we vaak bezoeken (in ons g
 - [control]: shut up!!!
 - [caps lock]+[spatie]: scan-mode aan/uitzetten
 - [H] / [shift]+[H]: Naar de volgende heading / vorige heading
-- [2] / [shift]+[2]: naar de volgde <h2> / vorige <h2>
+- [2] / [shift]+[2]: naar de volgende / vorige
 - [caps lock]+[F6]: open lijst met headings
 - [K] / [shift]+[K]: Naar de volgende link / vorige link
 - [caps lock]+[F7]: open lijst met links
@@ -2291,6 +2291,6 @@ Html validatie met behulp van de w3 validator. Door de aanpassingen die ik giste
 
 ### Zelf gedaan:
 
-webring gestyled
+webring gestyled, popup gemaakt aan de hand van practicum (voor de form).
 
 </details>
