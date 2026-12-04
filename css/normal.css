@@ -23,6 +23,7 @@
 html {
   color-scheme: light dark;
   --kastkleur: light-dark(#704830, #4f3323);
+  --kastrandkleur: light-dark(#4f3323, #704830);
   --lichtkleur: light-dark(#f7dec6, #e67f20);
   --wandkleur: light-dark(#faf0e6, #f0c9a3);
   --accentkleur: light-dark(#5e9e56, #545e4d);
@@ -391,7 +392,7 @@ main > section:nth-of-type(3) {
   grid-column: 1 / -1;
   grid-row: 4;
   background-color: var(--kastkleur);
-  border: 10px solid var(--kastkleur);
+  border: 10px solid var(--kastrandkleur);
 
   & nav ul {
     display: flex;
@@ -681,8 +682,8 @@ form p {
   margin: 3rem auto;
   padding: 1.5rem;
   border-radius: 2em;
-  border: 4px solid var(--lichtkleur);
-  background-color: var(--kastkleur);
+  border: 4px solid var(--kastkleur);
+  background-color: var(--kastrandkleur);
   color: white;
   display: grid;
   gap: 2rem;
@@ -724,8 +725,8 @@ form p {
     color: black;
 
     &:hover {
+      background-color: transparent;
       color: white;
-      background-color: var(--accentkleur);
       outline-color: var(--lichtkleur);
     }
   }
