@@ -2266,7 +2266,7 @@ We hebben dark patterns onderzocht op een website die we vaak bezoeken (in ons g
 <!--4 dec sprint 2 lesdag 3-->
 <!--4 dec sprint 2 lesdag 3-->
 
-<details open>
+<details>
 <summary>4 dec Sprint 2 Lesdag 3</summary>
 
 ### Wat heb ik vandaag gedaan:
@@ -2296,5 +2296,74 @@ webring gestyled, popup gemaakt aan de hand van practicum (voor de form). Schets
 <img src="./readme-images/nieuw ontwerp.png" alt="potloodschetsen van nieuwe ontwerprichting die beter toepasbaar is op telefoonschermen">
 
 Ik ben begonnen met deze uit te werken.
+
+</details>
+
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+<!--7 december Sprint 2 Lesdag 4-->
+
+<details open>
+<summary>7 december Sprint 2 Lesdag 4</summary>
+
+### Wat heb ik vandaag gedaan:
+
+We zijn begonnen met de bi-weekly geek over propaganda en desinformatie door/met ai.
+
+Daarna gingen we verder met het testen van de toegankelijkheid van onze website (onder andere met behulp van een screenreader, het toetsenbord en de WCAG richtlijnen checklist). Hier kwamen de volgende inzichten uit:
+
+Headings:
+
+- Nog niet geupdate na aanpassing layout (plankjes -> kast)
+- Kopjes zijn duidelijk en omschrijven de inhoud
+- Structuur van de kopjes is not niet helemaal logisch
+
+Links:
+
+- Sommige namen van de links kunnen nog verbeterd worden
+- Het is ook niet altijd duidelijk waar ze naar linken (bijvoorbeeld bij de platen)
+
+Interactie:
+
+- Volgorde van de focus states is duidelijk en klopt, en alles is te breieken
+- Er zijn momenteel geen active states (ook niet van toepassing, waarschijnlijk later bij de light/dark knop)
+
+Belangrijk: lang toevoegen op stukken html die in een andere taal zijn voor de screenreader, html heeft al lang="nl", alt-tekst duidelijk en uitgebreid, niet alleen om het af te vinken. Shift-tab + tab voor navigeren.
+
+WCAG checklist:
+
+<img src="./readme-images/WCAG-checklist-1.png" alt="WCAG checklist pagina 1" width="300">
+<img src="./readme-images/WCAG-checklist-2.png" alt="WCAG checklist pagina 1" width="300">
+<img src="./readme-images/WCAG-checklist-3.png" alt="WCAG checklist pagina 1" width="300">
+<img src="./readme-images/WCAG-checklist-4.png" alt="WCAG checklist pagina 1" width="300">
+<img src="./readme-images/WCAG-checklist-5.png" alt="WCAG checklist pagina 1" width="300">
+
+De aanpassingen die ik hierna heb uitgevoerd:
+
+- Titels aangepast en geupdate, structuur ervan verbeterd (kast -> planken -> onderdelen planken etc.)
+- Namen en doel links verbeterd.
+- Lang toegepast waar nodig.
+
+### Checkout vragen:
+
+#### _Waar staat WCAG en A11y voor?_
+
+> WCAG: Web Content Accessibility Guidelines, A11y: Accessibility (a-11 letters (ccessibilit)-y)
+
+#### _Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?_
+
+> Vooral met de screenreader, ik vind de commands en toetscombinaties best onhandig voor de navigatie. Het is heel anders dan sneltoetsen die ik normaal gebruik en is dus echt even wennen voor de navigatie
+
+#### _Met welke beperking rekening houden vind je het meest lastig? Vind je dat je beperkt wordt in wat je kunt ontwerpen? Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?_
+
+> De lastigste beperking om mee rekening te houden vind ik denk ik verrassend genoeg kleurenblindheid. Ik vind het namelijk best moeilijk om mooie kleuren te kiezen voor mijn ontwerp, vaak klopt het contrast ook nog niet, en omdat dit proces erg veel tijd kost vind ik dit het lastigst. Ik vind niet echt dat je beperkt wordt in wat je kunt ontwerpen, maar wel dat er een hoop dingen zijn waar je bewust van moet zijn, die niet altijd voor de hand liggen. Ik denk vooral dat het voorbeeld van Vasilis (met de website over geluidsfragmenten voor zijn blinde vriend) een goed inzicht was. Dit liet mij zien dat alt-tekst niet altijd "saai" hoeft te zijn
 
 </details>
