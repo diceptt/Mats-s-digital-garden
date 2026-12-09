@@ -20,9 +20,12 @@
   <body>
     <header></header>
 
+    <!--Skip link-->
+    <a href="#skip">Direct naar de inhoud</a>
+
     <main>
       <!--Pagina-titel-->
-      <h1>De digital garden van Mats</h1>
+      <h1>De <span lang="en">digital garden</span> van Mats</h1>
       <h2 class="visually-hidden">
         Een houten kast in een woonkamer, met meerdere planken en vakjes.
       </h2>
@@ -35,41 +38,41 @@
       </button>
 
       <!--Plank met platen-->
-      <section>
+      <section id="skip">
         <h2 class="visually-hidden">
           Een plank in een houten kast met platen erop
         </h2>
         <ul>
           <li>
-            <a href="#">
+            <a href="#" lang="en">
               <!-- PLACEHOLDER SVG HIER KOMEN EIGEN SVGS! -->
               <img
                 src="images/digital-garden-home/Home/trilogyhoes.jpeg"
                 width="2000"
                 height="2000"
-                alt="The Weeknd Trilogy albumhoes"
+                alt="The Weeknd Trilogy vinyl"
               />
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="#" lang="en">
               <!-- PLACEHOLDER SVG HIER KOMEN EIGEN SVGS! -->
               <img
                 src="images/digital-garden-home/Home/adrianne-lenker.png"
                 width="2000"
                 height="2000"
-                alt="Adrianne Lenker Songs and Instrumentals albumhoes"
+                alt="Adrianne Lenker Songs and Instrumentals vinyl"
               />
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="#" lang="en">
               <!-- PLACEHOLDER SVG HIER KOMEN EIGEN SVGS! -->
               <img
                 src="images/digital-garden-home/Home/radiohead-amnesiac.png"
                 width="2000"
                 height="2000"
-                alt="Radiohead Amnesiac albumhoes"
+                alt="Radiohead Amnesiac vinyl"
               />
             </a>
           </li>
@@ -159,20 +162,20 @@
         class="contact-knop"
         commandfor="contact-dialog"
         command="show-modal"
-        aria-label="Open contactformulier"
       >
         Neem contact op
       </button>
 
       <dialog id="contact-dialog" closedby="any">
+        <!--Knop bevat een emoji, en dus een aria-label-->
         <button
           type="button"
-          class="close"
+          class="sluiten"
           commandfor="contact-dialog"
           command="close"
           aria-label="Sluit formulier"
         >
-          X
+          ❌
         </button>
         <form action="https://api.web3forms.com/submit" method="POST">
           <input
@@ -183,15 +186,15 @@
           <fieldset>
             <legend>Contactformulier Mats's digital garden</legend>
             <label
-              >Naam
+              >Naam (vereist)
               <input type="text" name="naam" required />
             </label>
             <label>
-              Email
+              Email (vereist)
               <input type="email" name="mail" required />
             </label>
             <label>
-              Berichtje
+              Berichtje (vereist)
               <textarea name="bericht" required></textarea>
             </label>
             <label>

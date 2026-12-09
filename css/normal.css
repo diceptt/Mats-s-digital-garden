@@ -31,6 +31,8 @@ html {
   --bg-valid: yellow;
   --highlight-valid: green;
   --highlight-invalid: deeppink;
+  scroll-behavior: smooth;
+  scroll-padding: 1.5em;
 }
 
 /* a11yproject, van sanne geleerd */
@@ -44,9 +46,27 @@ html {
   width: 1px;
 }
 
+::selection {
+  background-color: var(--lichtkleur);
+  color: white;
+}
+
 /**************************
 - MARK: Algemene Styling
 **************************/
+
+body > a:nth-of-type(1) {
+  padding: 0.5em;
+  background-color: black;
+  color: white;
+  position: absolute;
+  top: 0;
+  left: -9999999em;
+
+  &:focus {
+    left: 0;
+  }
+}
 
 *,
 *::after,
@@ -470,7 +490,7 @@ textarea:valid:focus {
   outline: 0.2em solid var(--highlight-valid);
 }
 
-form:valid {
+form:valid button[type="submit"] {
   background-color: green;
 }
 
@@ -490,6 +510,14 @@ form p {
   padding: 0.75rem 1rem;
   border-radius: 0.5em;
   font-size: 0.8rem;
+}
+
+fieldset input[type="text"] {
+  width: 32ch;
+}
+
+fieldset input[type="email"] {
+  width: 40ch;
 }
 
 .contact-knop {
@@ -536,7 +564,7 @@ form p {
   width: 100%;
 }
 
-#contact-dialog .close {
+#contact-dialog .sluiten {
   position: absolute;
   top: 0.8rem;
   right: 0.8rem;
