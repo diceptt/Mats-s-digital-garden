@@ -25,7 +25,7 @@ html {
   --kastkleur: light-dark(#704830, #4f3323);
   --kastrandkleur: light-dark(#4f3323, #704830);
   --lichtkleur: light-dark(#f7dec6, #e67f20);
-  --wandkleur: light-dark(#faf0e6, #f0c9a3);
+  --wandkleur: light-dark(#f2f0ef, #363737);
   --accentkleur: light-dark(#5e9e56, #545e4d);
   --bg-invalid: lightpink;
   --bg-valid: yellow;
@@ -152,7 +152,7 @@ main > h1 {
     "Helvetica Neue",
     sans-serif;
   font-size: clamp(1.1rem, 3.5vw, 1.5rem);
-  color: var(--lichtkleur);
+  color: white;
   background-color: var(--kastrandkleur);
   padding: 1rem 0.45rem;
   letter-spacing: 0.04em;
@@ -231,9 +231,12 @@ main > section:nth-of-type(1) {
     border-radius: 0.25rem;
     overflow: hidden;
     transition: transform 0.3s ease;
+    filter: drop-shadow(0 -6px 12px rgb(from var(--lichtkleur) r g b / 0.35));
 
     &:hover {
       transform: translateY(-6px) rotate(2deg);
+      filter: drop-shadow(1px 1px yellow) drop-shadow(-1px -1px yellow)
+        drop-shadow(0px 1px yellow) drop-shadow(1px 0px yellow);
     }
   }
 
@@ -251,9 +254,9 @@ main > section:nth-of-type(1) {
     height: 100%;
     gap: 0.25rem;
     text-decoration: none;
-    color: var(--lichtkleur);
+    color: white;
     font-size: 0.75rem;
-    cursor: grab;
+    cursor: pointer;
 
     &:focus {
       border: 2px solid white;
@@ -342,14 +345,18 @@ main > section:nth-of-type(2) {
     padding: 0.5rem clamp(0.2rem, 1vw, 0.45rem);
     border-radius: 3px 3px 0 0;
     transition: transform 0.2s ease-in-out;
+    box-shadow: inset 0 12px 18px -6px rgb(from var(--lichtkleur) r g b / 0.35);
+    filter: drop-shadow(0 -6px 12px rgb(from var(--lichtkleur) r g b / 0.35));
 
     &:hover {
       transform: translateY(-10px);
+      filter: drop-shadow(1px 1px black) drop-shadow(-1px -1px black)
+        drop-shadow(0px 1px black) drop-shadow(1px 0px black);
     }
   }
 
   & nav li:nth-of-type(1) a {
-    background-color: aquamarine;
+    background-color: #f4ead5;
     transform: rotate(8deg);
     margin-right: clamp(0.25rem, 1vw, 0.5rem);
 
@@ -359,22 +366,22 @@ main > section:nth-of-type(2) {
   }
 
   & nav li:nth-of-type(2) a {
-    background-color: var(--accentkleur);
+    background-color: #e05a47;
     height: clamp(7.2rem, 25vw, 9.5rem);
   }
 
   & nav li:nth-of-type(3) a {
-    background-color: olive;
+    background-color: #f2b705;
     height: clamp(6rem, 20vw, 8rem);
   }
 
   & nav li:nth-of-type(4) a {
-    background-color: green;
+    background-color: #8fb996;
     height: clamp(5.8rem, 19vw, 7.5rem);
   }
 
   & nav li:nth-of-type(5) a {
-    background-color: orange;
+    background-color: #e88d67;
     height: clamp(6.8rem, 23vw, 9rem);
   }
 
@@ -384,6 +391,7 @@ main > section:nth-of-type(2) {
     width: clamp(4.5rem, 24vw, 9rem);
     max-width: 38%;
     display: block;
+    filter: drop-shadow(0 -6px 12px rgb(from var(--lichtkleur) r g b / 0.35));
 
     & img {
       width: 100%;
