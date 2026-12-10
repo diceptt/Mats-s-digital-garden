@@ -31,11 +31,23 @@
       </h2>
 
       <!--Lamp-->
-      <button type="button" lang="en">
-        <!-- PLACEHOLDER SVG HIER KOMEN EIGEN SVGS! -->
-        <svg></svg>
-        <span class="visually-hidden">Light / Dark mode button</span>
-      </button>
+<div class="light-dark-switch">
+  <label>
+    <input type="checkbox" name="dark-mode" value="dark-theme" class="visually-hidden" />
+    <!--Tijdelijke svg, hier komt eigen-->
+    <svg viewBox="0 0 100 117" aria-hidden="true">
+      <polygon points="22,50 78,50 64,12 36,12" fill="var(--lichtkleur)" />
+      <rect x="46" y="50" width="8" height="58" fill="#2b2b2b" />
+      <ellipse cx="50" cy="110" rx="24" ry="7" fill="#2b2b2b" />
+    </svg>
+    <span class="visually-hidden">Zet lamp aan of uit (licht / donker modus)</span>
+  </label>
+
+  <label class="auto-knop">
+    <input type="checkbox" name="modus-auto" value="auto-theme" />
+    Auto
+  </label>
+</div>
 
       <!--Plank met platen-->
       <section id="skip">
