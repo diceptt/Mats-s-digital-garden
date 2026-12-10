@@ -1,7 +1,7 @@
 # Learning Log Mats van Waarden
 
 <details>
-<summary>9 dec Sprint 2 Lesdag 5</summary>
+<summary>9 dec Sprint 2 Lesdag 5 (+ 10/12)</summary>
 
 ### Wat heb ik vandaag gedaan?
 
@@ -14,6 +14,15 @@ Op basis van de uitleg in de les aantekeningen gemaakt en toegankelijkheids upda
 - Form:valid button toegevoegd, dat het duidelijk is wanneer de gebruiker de juiste informatie ingevuld heeft
 - Formfields een logische lengte gegeven
 - Skiplink gemaakt en gestyled, komt alleen tevoorschijn bij focus.
+- Light-dark mode knop werkend gemaakt
+
+Voor sprint 3 nog over:
+
+- Telefoon repsonsiveness klopt nog niet helemaal (zelfde bij een gedraaid scherm, hier ook letters misschien wat groter maken?)
+- Lamp tekening invoegen
+- Vinyl tekeningen invoegen
+- Popovers voor vinyls maken, met informatie
+- Paginas (voor menu) maken.
 
 ```css
 body > a:nth-of-type(1) {
