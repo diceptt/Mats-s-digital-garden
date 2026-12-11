@@ -1,5 +1,32 @@
 # Learning Log Mats van Waarden
 
+<details open>
+<summary>11 dec Sprint 2 Retrospect</summary>
+
+### Wat heb ik vandaag gedaan?
+
+We zijn vandaag bezig gegaan met de retrospect van sprint 2. Ik heb deze sprint veel dingen geleerd. Hieronder zijn de oefeningen van de retrospect, het resultaat en de zelfevaluatie terug te zien. Daarnaast heb ik weer een voortgangsgesprek gehad, waarbij ik nuttige feedback verzameld heb (zie ook hieronder). Hiervoor moesten we ook de screenreader bedienen:
+
+- ctrl + windows + enter = start / stop screenreader
+- caps lock + f5 = links, buttons en andere interactieve elementen
+- caps lock + f6 = titels
+- shift tab / tab = navigatie
+
+<img src="./readme-images/retrospect2-oefeningen.png" width="300" alt="opwarmoefeningen voor het tekenen van de metafoor">
+<img src="./readme-images/retrospect2-piekendal.png" width="300" alt="piek en dal tekening sprint 2">
+<img src="./readme-images/retrospect2-metafoor.png" width="300" alt="metafoor sprint 2">
+<img src="./readme-images/retrospect2-zelfevaluatie.png" width="300" alt="zelfevaluatie sprint 2">
+
+### Feedback
+
+### Checkout
+
+##### Plan voordat sprint 3 begint:
+
+> Telefoon repsonsiveness klopt nog niet helemaal (zelfde bij een gedraaid scherm, hier ook letters misschien wat groter maken?), Lamp + vinyl tekening invoegen, popovers met informatie voor vinyls maken, paginas (voor menu) maken.
+
+</details>
+
 <details>
 <summary>9 dec Sprint 2 Lesdag 5 (+ 10/12)</summary>
 
@@ -18,7 +45,7 @@ Op basis van de uitleg in de les aantekeningen gemaakt en toegankelijkheids upda
 
 Voor sprint 3 nog over:
 
-- Telefoon repsonsiveness klopt nog niet helemaal (zelfde bij een gedraaid scherm, hier ook letters misschien wat groter maken?)
+- Telefoon responsiveness klopt nog niet helemaal (zelfde bij een gedraaid scherm, hier ook letters misschien wat groter maken?)
 - Lamp tekening invoegen
 - Vinyl tekeningen invoegen
 - Popovers voor vinyls maken, met informatie
