@@ -25,7 +25,7 @@ We zijn vandaag bezig gegaan met de retrospect van sprint 2. Ik heb deze sprint 
 
 ##### Plan voordat sprint 3 begint:
 
-> Telefoon repsonsiveness klopt nog niet helemaal (zelfde bij een gedraaid scherm, hier ook letters misschien wat groter maken?), Lamp + vinyl tekening invoegen, popovers met informatie voor vinyls maken, paginas (voor menu) maken.
+> Telefoon repsonsiveness klopt nog niet helemaal (zelfde bij een gedraaid scherm, hier ook letters misschien wat groter maken?), Lamp + vinyl tekening invoegen, popovers met informatie voor vinyls maken, interactie fixen.
 
 </details>
 
