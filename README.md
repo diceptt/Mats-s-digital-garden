@@ -19,7 +19,9 @@ We zijn vandaag bezig gegaan met de retrospect van sprint 2. Ik heb deze sprint 
 
 ### Feedback
 
-### Checkout
+- begin opnieuw en dan klein --> dat is bijna gelukt --> en dan nog de fancy pancy coole dingen
+- interactie nog tweaken (keyboard controls, stemmen voiceover etc.)
+- formulier is 'heel erg lelijk' --> past niet bij website
 
 ##### Plan voordat sprint 3 begint:
 
