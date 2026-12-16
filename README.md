@@ -1,6 +1,109 @@
 # Learning Log Mats van Waarden
 
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+<!-- 16 dec Sprint 3 les 1 -->
+
 <details open>
+<summary>16 dec Sprint 3 les 1</summary>
+
+### Wat heb ik vandaag gedaan
+
+Ik ben verder gegaan met het uitwerken van een van de schetsen van maandag. Ik heb hier een grid voor gebruikt, zoals we vandaag gezien hebben. Dit valt hieronder te zien
+
+<img src="./readme-images/spinvistypografie.png" alt="eerste versie voor ik vergeet spinvis vormgeving" width="300">
+
+```css
+main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  align-content: center;
+  column-gap: 12px;
+  row-gap: 2.345em;
+  padding: 2.345em 0;
+}
+
+.strofe {
+  grid-column: 3 / span 12;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  align-items: baseline;
+  column-gap: 12px;
+  row-gap: 2.345em;
+  border: 5px solid #333;
+  padding: 2.345em 5em;
+}
+```
+
+### Checkout
+
+##### Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.
+
+> Dan heb je als ontwerper een layout om je aan vast te houden, die als hulp/richtlijn dient voor het verder maken van je ontwerp. Ook help dit dit de bezoeker, omdat het natuurlijk aanvoelt en "klopt".
+
+##### Noem drie manieren om chaos in je ontwerp te voorkomen.
+
+> Grid gebruiken, een typografie systeem gebruiken, hierarchie toepassen
+
+##### Hoeveel gekkigheid moet er in je werk zitten?
+
+> Zo veel mogelijk!
+
+</details>
+
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+<!-- 14 dec Sprint 3 kickoff -->
+
+<details>
+<summary>14 dec Sprint 3 kickoff</summary>
+
+### Wat heb ik vandaag gedaan
+
+Ik ben begonnen met een nummer kiezen voor de lyric opdracht. Ik heb gekozen voor het nummer van spinvis, omdat ik denk dat dit het beste bij mijn pagina en gekozen sfeer past. Voor het stuk waar ik mee ga werken is de volgende verse (nr. 2): Voor ik vergeet en later alles anders heet - Voor ik vergeet en ik de feiten en de cijfers en de namen van de schrijvers niet meer weet - De hele dag en alle woorden en elk uur - De hele dag en ook de nacht - En de zomers en de handen van mijn vader vergeet ik op den duur.
+
+<img src="" alt="10 schetsen van mogelijke vormgeving van typografie" width="300">
+
+### Checkout
+
+##### _Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)_
+
+> Kerning: Het handmatig aanpassen van de ruimte tussen twee specifieke karakters om optische gaten te voorkomen. Tracking: Het gelijkmatig aanpassen van de ruimte tussen alle letters in een woord, zin of tekstblok. Leading: De verticale afstand tussen twee opeenvolgende regels tekst, gemeten van basislijn tot basislijn. Flush-left: Tekst die aan de linkerkant strak is uitgelijnd en aan de rechterkant rafelig afloopt. Flush-right: Tekst die aan de rechterkant strak is uitgelijnd en aan de linkerkant rafelig afloopt. Centered: Tekst waarbij elke regel in het midden wordt uitgelijnd, met symmetrische randen aan beide zijden. Justified: Tekst die zowel links als rechts strak is uitgelijnd door de witruimte tussen woorden op te rekken. Indent: Een inspringing waarbij de eerste regel van een alinea verder naar rechts begint dan de rest van de tekst. Outdent: Een hangende inspringing waarbij de eerste regel aan de linkerkant uitsteekt ten opzichte van de rest van de alinea. Modular scale: Een wiskundige reeks getallen op basis van een vaste verhouding om lettergroottes en witruimtes te bepalen / vast te stellen. Focus punt: Het belangrijkste visuele ankerpunt in een ontwerp dat als eerste de aandacht van de kijker trekt. Vijf soorten contrast: De vijf manieren om visuele hiërarchie aan te brengen, namelijk contrast in grootte, gewicht, vorm/stijl, kleur/toonwaarde en richting/positie. Spatial tension: De visuele energie of dynamiek die ontstaat door de onderlinge afstand van elementen ten opzichte van elkaar en de randen van de pagina.
+
+##### _Wat is jouw ideale regellengte (measure)? Leg uit waarom._
+
+> Mijn ideale regellengte ligt rond de 65 tekens. Dit komt omdat deze in de typografie over het algemeen tussen de 45 - 75 tekens ligt, wat dit een mooie tussenweg maakt.
+
+##### _Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?_
+
+> Grootte of plaatsing, dit zijn de meest opvallende en ook voor veel mensen de meest vanzelfsprekende oplossing.
+
+</details>
+
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+<!-- 11 dec Sprint 2 Retrospect -->
+
+<details>
 <summary>11 dec Sprint 2 Retrospect</summary>
 
 ### Wat heb ik vandaag gedaan?
